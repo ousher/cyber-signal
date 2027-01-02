@@ -1,1 +1,0 @@
-import{c as e}from"./locale-BUjyEkU3.js";import{n as t}from"./digests-BPpHuHNB.js";import{t as n}from"./cut-view-CFwIARSc.js";var r=e();function i(){return(0,r.jsx)(n,{date:t})}export{i as component};
