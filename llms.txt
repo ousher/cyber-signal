@@ -1,0 +1,20 @@
+# Cyber Signal
+
+> The morning dispatch for people who hold the keys to production. A daily, human-reviewed selection of security news with sources, and a ledger of Czech cyber incidents. Published in Czech and English by TIA, Prague.
+
+The selection is ours; the underlying articles are not. Scores (0-100) mostly measure how severe a flaw is, not the impact on victims. The Czech ledger starts in November 2026 and is not complete.
+
+## Read
+
+- [Today's edition](https://cyber-signal.cz/en/): English
+- [Dnešní vydání](https://cyber-signal.cz/): Czech
+- [Archive](https://cyber-signal.cz/en/archive/): all editions
+- [Czech incidents](https://cyber-signal.cz/en/cesko/): who was hit, what leaked, what to do
+- [KEV-WATCH](https://cyber-signal.cz/en/kev-watch/): sealed predictions and their result
+- [About](https://cyber-signal.cz/en/o-nas/): how stories are chosen, what AI does, known limits
+
+## Machine-readable
+
+- [Daily edition RSS](https://cyber-signal.cz/en/rss.xml)
+- [Czech incidents RSS](https://cyber-signal.cz/en/cesko/rss.xml)
+- [MCP server](https://hydra-mcp.tia-hydra.workers.dev/mcp): read-only, no login
