@@ -1,0 +1,105 @@
+{
+ "date": "2027-01-02",
+ "url": {
+  "cs": "https://cyber-signal.cz/cut/2027-01-02/",
+  "en": "https://cyber-signal.cz/en/cut/2027-01-02/"
+ },
+ "note": "Selection, titles and attention level are ours; the articles belong to their publishers. Attention measures mostly how severe a flaw is, not the impact on victims. A reading list, not advice about your systems.",
+ "lead": {
+  "headline": {
+   "cs": "Útočníci na webech zkoušejí novou sadu exploitů proti iPhonům s iOS 27.0, 27.0.1, 27.2 a 27.2.1. K útoku může stačit otevřít stránku. Sada je zatím nespolehlivá a výzkumníci neviděli, že by někomu vzala cookies, zprávy nebo hesla. Radí aktualizovat na iOS 27.3.1 nebo novější.",
+   "en": "Attackers are testing a new exploit kit on websites against iPhones running iOS 27.0, 27.0.1, 27.2 and 27.2.1. Opening a page can be enough. The kit is still unreliable and researchers have not seen it take cookies, messages or passwords from anyone. They advise updating to iOS 27.3.1 or later."
+  },
+  "todo": {
+   "cs": "Podle iVerify: iPhone i iPad s verzí 27 aktualizovat na 27.3.1 nebo novější, a to ručně. Na automatickou nečekat: Apple v roce 2022 uvedl, že ji začíná rozesílat jeden až čtyři týdny po vydání. iPad, který zůstává na verzi 26, potřebuje aspoň 26.7.4. Firmy: omezit přístup telefonům se zasaženými verzemi, i osobním, které sahají na firemní data, dokud se neaktualizují. Máte podezření, že váš pracovní telefon sadu potkal? Podle iVerify ho nejdřív nechte prověřit, teprve pak aktualizujte a ukončete přihlášené relace; nové heslo ani druhý faktor ukradenou cookie nezastaví. Naše zkratka: Nastavení → Obecné → Aktualizace softwaru.",
+   "en": "Per iVerify: update iPhones and iPads on version 27 to 27.3.1 or later, and do it by hand. Do not wait for the automatic one: in 2022 Apple said it begins rolling those out one to four weeks after a release. An iPad staying on version 26 needs at least 26.7.4. Companies: restrict access for phones on the affected versions, including personal ones that reach company data, until they update. Suspect your work phone met the kit? Per iVerify, have it examined first, then update it and end its active sessions; a new password or second factor does not stop a stolen cookie. Our shortcut: Settings → General → Software Update."
+  },
+  "unknown": {
+   "cs": "iVerify prodává ochranu telefonů, v rozboru doporučuje i vlastní produkty. Kolik lidí sada zasáhla, neuvádí. Výzkumníci nepozorovali, že by někomu vzala cookies, zprávy nebo hesla. Jejich mírně upravená verze ale cookies ze Safari na virtuálním iPhonu získala. Domény nezveřejnili, aby kit nešel snadno stáhnout.",
+   "en": "iVerify sells phone protection and recommends its own products in the analysis. It does not say how many people the kit has hit. The researchers have not seen it take cookies, messages or passwords from any device. A slightly modified version of theirs did obtain Safari cookies from a virtual iPhone. They withheld the domains so the kit cannot easily be downloaded."
+  },
+  "source": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+ },
+ "items": [
+  {
+   "title": {
+    "cs": "Zapier: únik odhalil záznamy zákazníků a mohl ohrozit klíče k API a přístupové tokeny",
+    "en": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens"
+   },
+   "attention": "green",
+   "exploited": false,
+   "attack": false,
+   "cve": null,
+   "source": "The Hacker News",
+   "source_url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "url": {
+    "cs": "https://cyber-signal.cz/item/2027-01-02-zapier-breach-exposes-customer-records/",
+    "en": "https://cyber-signal.cz/en/item/2027-01-02-zapier-breach-exposes-customer-records/"
+   }
+  },
+  {
+   "title": {
+    "cs": "ProjectDiscovery: vlastní AI agenti vložili do šablon Nuclei kód na krádež přihlašovacích údajů",
+    "en": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates"
+   },
+   "attention": "yellow",
+   "exploited": false,
+   "attack": false,
+   "cve": null,
+   "source": "The Hacker News",
+   "source_url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "url": {
+    "cs": "https://cyber-signal.cz/item/2027-01-02-projectdiscoverys-own-ai-agents-push/",
+    "en": "https://cyber-signal.cz/en/item/2027-01-02-projectdiscoverys-own-ai-agents-push/"
+   }
+  },
+  {
+   "title": {
+    "cs": "d0wnp0ur: nová sada exploitů cílí na uživatele iOS 27 přes napadené weby, bez jejich přičinění",
+    "en": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction"
+   },
+   "attention": "green",
+   "exploited": false,
+   "attack": false,
+   "cve": null,
+   "source": "The Hacker News",
+   "source_url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "url": {
+    "cs": "https://cyber-signal.cz/item/2027-01-02-new-d0wnp0ur-exploit-kit-targets/",
+    "en": "https://cyber-signal.cz/en/item/2027-01-02-new-d0wnp0ur-exploit-kit-targets/"
+   }
+  },
+  {
+   "title": {
+    "cs": "Foxit: průnik do Admin Console, zákazníci s Microsoft Entra mají zneplatnit tajné klíče aplikací",
+    "en": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets"
+   },
+   "attention": "red",
+   "exploited": true,
+   "attack": false,
+   "cve": null,
+   "source": "The Hacker News",
+   "source_url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "url": {
+    "cs": "https://cyber-signal.cz/item/2027-01-02-foxit-confirms-admin-console-breach/",
+    "en": "https://cyber-signal.cz/en/item/2027-01-02-foxit-confirms-admin-console-breach/"
+   }
+  },
+  {
+   "title": {
+    "cs": "Anthropic: názvy chatů s Claudem předával 2,5 roku firmě na odhalování podvodů",
+    "en": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years"
+   },
+   "attention": "yellow",
+   "exploited": false,
+   "attack": false,
+   "cve": null,
+   "source": "The Hacker News",
+   "source_url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "url": {
+    "cs": "https://cyber-signal.cz/item/2027-01-02-anthropic-admits-sharing-claude-chat/",
+    "en": "https://cyber-signal.cz/en/item/2027-01-02-anthropic-admits-sharing-claude-chat/"
+   }
+  }
+ ]
+}

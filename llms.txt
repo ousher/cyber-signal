@@ -17,4 +17,7 @@ The selection is ours; the underlying articles are not. Scores (0-100) mostly me
 
 - [Daily edition RSS](https://cyber-signal.cz/en/rss.xml)
 - [Czech incidents RSS](https://cyber-signal.cz/en/cesko/rss.xml)
+- [Today as JSON](https://cyber-signal.cz/today.json)
+- [Czech incidents as JSON](https://cyber-signal.cz/cesko/incidents.json)
+- [Corrections](https://cyber-signal.cz/en/opravy/): what we missed and fixed
 - [MCP server](https://hydra-mcp.tia-hydra.workers.dev/mcp): read-only, no login
